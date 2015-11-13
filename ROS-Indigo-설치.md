@@ -1,3 +1,10 @@
+### 1. NTP(Network Time Protocol) 설정
+    sudo apt-get install crony
+    sudo ntpupdate ntp.ubuntu.com
+
+### 1. Locale 설정 (라즈베리 파이에서 설치시)
+    sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSIX
+
 ### 2. 소스리스트 추가
     sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
 
