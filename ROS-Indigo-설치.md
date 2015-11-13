@@ -17,8 +17,8 @@
 
 ### 5. ROS indigo 설치
 * Desktop에서 설치 시
-
-
+    
+    
       sudo apt-get install ros-indigo-desktop-full
       sudo apt-get install dos-indigo-rqt-*
 
