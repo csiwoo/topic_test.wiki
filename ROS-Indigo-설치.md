@@ -1,0 +1,13 @@
+### 2. 소스리스트 추가
+    sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
+
+### 3. 키 설정
+    wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+
+### 4. 패키지 인덱스 업데이트
+    sudo apt-get update
+    sudo apt-get upgrade
+
+### 5. ROS indigo 설치
+    sudo apt-get install ros-indigo-desktop-full
+    sudo apt-get install dos-indigo-rqt-*
